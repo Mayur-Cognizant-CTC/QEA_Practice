@@ -1,0 +1,7 @@
+base\BaseTest.class
+POMDemo\LoginPage.class
+POMDemo\LoginTest.class
+POMDemo\LoginPage2.class
+pages\LoginPage.class
+POMDemo\LoginWithoutPOM.class
+tests\LoginTest.class
